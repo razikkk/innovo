@@ -3,14 +3,14 @@ import { Phone, Mail } from "lucide-react";
 
 const contacts = [
   { title: "HSE Area Manager", name: "John Doe", phone: "+91 9876543210", email: "john@company.com" },
-  { title: "HSE Manager", name: "Ameen Rahman", phone: "+91 9123456789", email: "ameen@company.com" },
-  { title: "HSE Engineer", name: "Sara Khan", phone: "+91 9345678901", email: "sara@company.com" },
+  { title: "HSE Manager", name: "Ameen Rahman", phone: "+971581779096", email: "ameen@company.com" },
+  { title: "HSE Engineer", name: "Sara Khan", phone: "052 928 3739", email: "sara@company.com" },
   { title: "HSE Officer", name: "Mohammed Ali", phone: "+91 9012345678", email: "ali@company.com" },
-  { title: "HSE Inspector", name: "Rahul Dev", phone: "+91 9234567890", email: "rahul@company.com" },
-  { title: "Lifting Engineer", name: "Vikram Singh", phone: "+91 9456789012", email: "vikram@company.com" },
-  { title: "Site Nurse", name: "Fatima Noor", phone: "+91 9678901234", email: "fatima@company.com" },
-  { title: "Logistics Coordinator", name: "Ravi Kumar", phone: "+91 9789012345", email: "ravi@company.com" },
-  { title: "Emergency Number", name: "Emergency Helpline", phone: "+91 9999999999", email: "support@company.com" },
+  { title: "HSE Inspector", name: "Rahul Dev", phone: "+971588496899", email: "rahul@company.com" },
+  { title: "Lifting Engineer", name: "Vikram Singh", phone: "+971569634738", email: "vikram@company.com" },
+  { title: "Site Nurse", name: "Fatima Noor", phone: "+971556390563", email: "fatima@company.com" },
+  { title: "Logistics Coordinator", name: "Ravi Kumar", phone: "+971 56 870 8346", email: "ravi@company.com" },
+  { title: "Emergency Number", name: "Emergency Helpline", phone: "+971 54 720 3413", email: "support@company.com" },
 ];
 
 const galleryImages = [
@@ -64,17 +64,17 @@ const Home = () => {
                 className="bg-white rounded-2xl shadow-md p-6 hover:shadow-lg transition-all duration-300"
               >
                 <h3 className="text-xl font-semibold text-blue-700 mb-2">{contact.title}</h3>
-                <p className="text-gray-700 font-medium mb-1">{contact.name}</p>
+                {/* <p className="text-gray-700 font-medium mb-1">{contact.name}</p> */}
 
-                <div className="flex items-center text-gray-600 text-sm mb-1">
+             <div className="flex items-center text-gray-600 text-sm mb-1">
                   <Phone className="w-4 h-4 mr-2 text-blue-500" />
                   <span>{contact.phone}</span>
                 </div>
 
-                <div className="flex items-center text-gray-600 text-sm">
+                {/* <div className="flex items-center text-gray-600 text-sm">
                   <Mail className="w-4 h-4 mr-2 text-blue-500" />
                   <span>{contact.email}</span>
-                </div>
+                </div> */}
               </div>
             ))}
           </div>
